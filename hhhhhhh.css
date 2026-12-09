@@ -1,0 +1,184 @@
+
+body {
+    direction: rtl;
+    font-family: Tahoma, Arial;
+    background-color: #f2f4f7;
+    margin: 0;
+    text-align: center;
+}
+
+header {
+    background-color: #203647;
+    color: white;
+    padding: 65px 20px 30px;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+header p {
+    font-size: 17px;
+}
+
+strong {
+    color: #f5b544;
+}
+
+nav {
+    background-color: #f5b544;
+    padding: 18px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.tag {
+    color: #203647;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+}
+
+.tag:hover {
+    color: white;
+}
+
+#home {
+    background-color: white;
+    padding: 55px 20px;
+    margin: 25px 15px;
+    border-radius: 10px;
+    position: relative;
+}
+
+#home h2 {
+    color: #203647;
+    font-size: 28px;
+}
+
+#home p {
+    color: #555;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #f5b544;
+    color: #203647;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #203647;
+    color: white;
+}
+
+#kala {
+    padding: 30px 15px;
+}
+
+#kala h2 {
+    color: #203647;
+    font-size: 28px;
+}
+
+#kala > p {
+    color: #666;
+}
+
+.kala {
+    display: inline-block;
+    background-color: white;
+    width: 260px;
+    padding: 15px;
+    margin: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    position: relative;
+    vertical-align: top;
+    box-sizing: border-box;
+}
+
+.offer {
+    background-color: #e74c3c;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 5px;
+    position: absolute;
+    top: 22px;
+    right: 22px;
+    font-size: 12px;
+}
+
+.kala:hover {
+    box-shadow: 0 5px 15px #bbb;
+}
+
+.kala img {
+    width: 100%;
+    height: 170px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.kala h3 {
+    color: #203647;
+    font-size: 20px;
+}
+
+.kala p {
+    color: #666;
+    font-size: 14px;
+}
+
+.price {
+    color: #d18a00 ;
+    font-size: 17px ;
+    font-weight: bold;
+}
+
+.buy {
+    display: block;
+    background-color: #203647;
+    color: white;
+    padding: 11px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+.buy:hover {
+    background-color: #f5b544;
+    color: black;
+}
+
+#about, #call {
+    background-color: white;
+    margin: 25px 15px;
+    padding: 35px 20px;
+    border-radius: 10px;
+}
+
+#about h2, #call h2 {
+    color: #203647;
+}
+
+#about p, #call p {
+    color: #555;
+    line-height: 2;
+}
+
+footer {
+    background-color: #203647;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+}
